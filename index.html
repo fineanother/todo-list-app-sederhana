@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catatan & To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>📝 Catatan & Tugas Hari Ini</h2>
+
+        <!-- Form Input Tugas -->
+        <div class="input-box">
+            <input type="text" id="input-tugas" placeholder="Tulis tugas baru di sini...">
+            <select id="pilihan-prioritas">
+                <option value="Biasa">Biasa</option>
+                <option value="Penting">Penting</option>
+            </select>
+            <button onclick="tambahTugas()">Tambah</button>
+        </div>
+
+        <!-- Filter / Pencarian -->
+        <div class="filter-box">
+            <input type="text" id="input-cari" placeholder="🔍 Cari catatan..." onkeyup="filterTugas()">
+        </div>
+        
+
+        <!-- Tambahkan tombol ini di bawah filter pencarian -->
+        <button class="btn-hapus-selesai" onclick="hapusSemuaSelesai()">🧹 Hapus Semua yang Selesai</button>
+
+        <!-- Wadah List Tugas -->
+        <div id="daftar-tugas"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
